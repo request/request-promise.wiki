@@ -26,4 +26,4 @@ This name conflict is most likely introduced by a new version of Request which n
   rp.post('form.php').promise().catch(...);
   ```
 
-2. If you need to change your code according to option 1 but don't want to you may install an earlier version of Request and wait for the release notes of the next version of Request-Promise. They may recommend a more viable solution.
+2. If you need to change your code according to option 1 but don't want to invest your time right now, you may install an earlier version of Request and wait for the release notes of the next version of Request-Promise. They may recommend a more viable solution.
