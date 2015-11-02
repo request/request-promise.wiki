@@ -27,3 +27,21 @@ This name conflict is most likely introduced by a new version of Request which n
   ```
 
 2. If you need to change your code according to option 1 but don't want to invest your time right now, you may install an earlier version of Request and wait for the release notes of the next version of Request-Promise. They may recommend a more viable solution.
+
+## npm ERR! Error: failed to fetch from registry:
+
+If you have this error, odds are your versions are out of date and you're not on the right repository to update them.
+
+I had this issue with npm v1.1.4 (and node v0.6.12), which are the Ubuntu 12.04 repository versions.
+
+It looks like that version of npm isn't supported any more, updating node (and npm with it) resolved the issue.
+
+First, uninstall the outdated version (optional, but I think this fixed an issue I was having with global modules not being pathed in).
+
+sudo apt-get purge nodejs npm
+Then enable nodesource's repo and install:
+
+curl -sL https://deb.nodesource.com/setup | sudo bash -
+sudo apt-get install -y nodejs
+
+*Sourced from: http://stackoverflow.com/questions/12913141/message-failed-to-fetch-from-registry-while-trying-to-install-any-module
